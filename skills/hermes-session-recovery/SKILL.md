@@ -74,8 +74,7 @@ DB="/absolute/path/to/the/selected/profile/state.db" python - <<'PY'
 import os
 import sqlite3
 
-db = os.environ["DB"]
-con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+con = sqlite3.connect(f"file:/absolute/path/to/profile/state.db?mode=ro", uri=True)
 con.row_factory = sqlite3.Row
 
 tables = {
